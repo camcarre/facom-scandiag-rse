@@ -1,0 +1,4 @@
+.paul/
+.DS_Store
+*.swp
+data/photos/.gitkeep
